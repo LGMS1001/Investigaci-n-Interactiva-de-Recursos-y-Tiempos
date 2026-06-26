@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DALy Web | Recursos Organizacionales</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img src="imagenes/favicon-dark.png" alt="Logo DALy Web">
+            <span>DALy Web</span>
+        </a>
+        <ul class="menu">
+            <li>
+                <a href="#inicio">Inicio</a>
+            </li>
+            <li>
+                <a href="#recursos">Recursos</a>
+            </li>
+            <li>
+                <a href="#gantt">Gantt</a>
+            </li>
+            <li>
+                <a href="#referencias">Referencias</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-contenido">
+        <img src="imagenes/Logo.png"
+             alt="Logo DALy Web"
+             class="hero-logo">
+        <h1>
+            Planeación y Organización del Trabajo
+        </h1>
+        <h2>
+            DALy Web | Meza Solis Lady Guadalupe | CFO
+        </h2>
+        <p>
+
+            Landing interactiva desarrollada para presentar los conceptos
+            fundamentales de Recursos Operativos y Planificación del Tiempo,
+            aplicados al proyecto DALy Web mediante HTML, CSS y JavaScript.
+        </p>
+
+        <a href="#recursos" class="btn-hero">
+            Comenzar recorrido
+        </a>
+    </div>
+</section>
+
+<section class="recursos" id="recursos">
+    <div class="titulo-seccion">
+        <h2>Recursos Operativos</h2>
+        <p>
+            Descubre los recursos esenciales para el funcionamiento de una
+            organización tecnológica.
+        </p>
+    </div>
+
+    <div class="cards-recursos">
+        <div class="card-recurso" data-modal="humano">
+            <div class="icono">
+                <img src="imagenes/icono-humano.png" alt="Recurso Humano">
+            </div>
+            <h3>Recurso Humano</h3>
+            <button>
+                Ver información
+            </button>
+        </div>
+
+        <div class="card-recurso" data-modal="material">
+            <div class="icono">
+                <img src="imagenes/icono-material.png" alt="Recurso Material">
+            </div>
+            <h3>Recurso Material</h3>
+            <button>
+                Ver información
+            </button>
+
+        </div>
+
+        <div class="card-recurso" data-modal="financiero">
+            <div class="icono">
+                <img src="imagenes/icono-financiero.png" alt="Recurso Financiero">
+            </div>
+            <h3>Recurso Financiero</h3>
+            <button>
+                Ver información
+            </button>
+        </div>
+    </div>
+</section>
+
+<div class="modal" id="humano">
+    <div class="contenido-modal">
+        <span class="cerrar">
+            &times;
+        </span>
+        <h2>
+            <img src="imagenes/icono-humano.png" alt="Recurso Humano"> Recurso Humano
+        </h2>
+
+        <h3>
+            Definición Técnica
+        </h3>
+        <p>
+            Es el capital más valioso de una organización. Consiste en la delimitación
+            de roles, perfiles y responsabilidades de las personas para ejecutar de
+            manera óptima las tareas de un proceso. Se define mediante un perfil de
+            puesto que establece qué competencias técnicas requiere el colaborador y
+            cuáles son sus entregables clave para evitar duplicidad de funciones.
+        </p>
+
+        <h3>
+            Ejemplo DALy Web
+        </h3>
+        <p>
+            En DALy Web el recurso humano se divide en roles especializados para el
+            desarrollo del MVP. La CEO dirige la estrategia comercial, el CTO desarrolla
+            la arquitectura del software, la COO coordina la operación y el CFO
+            administra el flujo de caja, controla el gasto en la nube y evalúa la
+            viabilidad financiera del proyecto.
+        </p>
+    </div>
+</div>
+
+<div class="modal" id="material">
+    <div class="contenido-modal">
+        <span class="cerrar">
+            &times;
+        </span>
+        <h2>
+            <img src="imagenes/icono-material.png" alt="Recurso Material"> Recurso Material
+        </h2>
+
+        <h3>
+            Definición Técnica
+        </h3>
+        <p>
+            Son los activos físicos e intangibles necesarios para el funcionamiento de
+            un proyecto tecnológico. Incluyen hardware como computadoras y servidores,
+            además de software, bases de datos, APIs, licencias y plataformas de
+            desarrollo.
+        </p>
+
+        <h3>
+            Ejemplo DALy Web
+        </h3>
+        <p>
+            DALy Web utiliza la API de OpenAI para la generación inteligente de
+            contenido, Supabase como backend y base de datos, Vercel para el despliegue
+            del sitio y herramientas como Canva y Figma para el diseño de interfaces.
+        </p>
+
+    </div>
+</div>
+
+<div class="modal" id="financiero">
+    <div class="contenido-modal">
+        <span class="cerrar">
+            &times;
+        </span>
+        <h2>
+            <img src="imagenes/icono-financiero.png" alt="Recurso Financiero"> Recurso Financiero
+        </h2>
+
+        <h3>
+            Definición Técnica
+        </h3>
+        <p>
+            Es el recurso monetario que permite mantener la operación del proyecto.
+            Se divide en los siguientes tipos de costos:
+        </p>
+        <ul class="lista-costos">
+            <li>
+                <strong>Costo Operativo:</strong>
+                Es el gasto total necesario para mantener en funcionamiento el proyecto.
+            </li>
+
+            <li>
+                <strong>Costo Fijo:</strong>
+                Son gastos constantes que no dependen del número de usuarios o del volumen de producción, como la renta o las licencias anuales.
+            </li>
+
+            <li>
+                <strong>Costo Variable:</strong>
+                Son gastos que cambian según el nivel de actividad del software, por ejemplo el consumo de servidores bajo demanda o la energía eléctrica.
+            </li>
+
+            <li>
+                <strong>Importancia de proyectarlos:</strong>
+                Permite calcular el punto de equilibrio, evitar problemas de liquidez y demostrar la viabilidad económica del proyecto.
+            </li>
+        </ul>
+
+        <h3>
+            Ejemplo DALy Web
+        </h3>
+        <p>
+            DALy Web aprovecha planes educativos gratuitos para Canva y Figma,
+            manteniendo costos fijos de $0 MXN. El costo variable estimado es de hasta
+            $5 USD mensuales para el consumo de la API de OpenAI durante las pruebas
+            del sistema.
+        </p>
+    </div>
+</div>
+
+<section class="gantt" id="gantt">
+    <div class="titulo-seccion">
+        <h2>
+            Planificación del Tiempo
+        </h2>
+        <p>
+            El Diagrama de Gantt permite organizar las actividades de un
+            proyecto, asignar responsables y controlar el avance de cada
+            etapa mediante una línea del tiempo.
+        </p>
+
+    </div>
+    <div class="gantt-container">
+        <div class="encabezado">
+            <span></span>
+            <span>Semana 1</span>
+            <span>Semana 2</span>
+            <span>Semana 3</span>
+            <span>Semana 4</span>
+        </div>
+
+        <div class="fila">
+            <span>Requerimientos</span>
+            <div class="barra semana1"
+                data-info="CEO y COO">
+            </div>
+        </div>
+
+        <div class="fila">
+            <span>Base de Datos</span>
+            <div class="barra semana1"
+                data-info="CTO">
+            </div>
+        </div>
+
+        <div class="fila">
+            <span>Backend</span>
+            <div class="barra semana23"
+                data-info="CTO">
+            </div>
+        </div>
+
+        <div class="fila">
+            <span>Control Costos</span>
+            <div class="barra semana23"
+                data-info="CFO">
+            </div>
+        </div>
+
+        <div class="fila">
+            <span>Entrega Final</span>
+            <div class="barra semana4"
+                data-info="Todo el equipo">
+            </div>
+        </div>
+    </div>
+
+    <div class="cards-gantt">
+        <div class="card-gantt"
+            data-modal="modalQueEs">
+            <div class="icono">
+                <img src="imagenes/icono-libro.png" alt="Qué es">
+            </div>
+            <h3>
+                ¿Qué es?
+            </h3>
+            <button>
+                Ver más
+            </button>
+        </div>
+
+        <div class="card-gantt"
+            data-modal="modalComponentes">
+            <div class="icono">
+                <img src="imagenes/icono-componentes.png" alt="Componentes">
+            </div>
+            <h3>
+                Componentes
+            </h3>
+            <button>
+                Ver más
+            </button>
+        </div>
+
+        <div class="card-gantt"
+            data-modal="modalImportancia">
+            <div class="icono">
+                <img src="imagenes/icono-importancia.png" alt="Importancia">
+            </div>
+            <h3>
+                Importancia
+            </h3>
+            <button>
+                Ver más
+            </button>
+        </div>
+
+        <div class="card-gantt"
+            data-modal="modalEjemplo">
+            <div class="icono">
+                <img src="imagenes/Logo.png" alt="DALy Web">
+            </div>
+            
+            <button>
+                Ver más
+            </button>
+        </div>
+    </div>
+</section>
+
+<div class="modal" id="modalQueEs">
+    <div class="contenido-modal">
+        <span class="cerrar">&times;</span>
+
+        <h2><img src="imagenes/icono-libro.png" alt="Qué es"> ¿Qué es un Diagrama de Gantt?</h2>
+
+        <p>
+            El Diagrama de Gantt es una herramienta de gestión gráfica
+            desarrollada por Henry Gantt a principios del siglo XX.
+        </p>
+
+        <p>
+            Representa las actividades de un proyecto mediante barras
+            horizontales distribuidas sobre una línea del tiempo, permitiendo
+            conocer cuándo inicia y cuándo termina cada tarea.
+        </p>
+
+        <h3>¿Para qué sirve?</h3>
+        <ul class="lista-costos">
+            <li>Planificar proyectos.</li>
+            <li>Organizar actividades.</li>
+            <li>Controlar el avance.</li>
+            <li>Optimizar recursos.</li>
+            <li>Detectar retrasos antes de la entrega.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="modal" id="modalComponentes">
+    <div class="contenido-modal">
+        <span class="cerrar">&times;</span>
+        <h2><img src="imagenes/icono-componentes.png" alt="Componentes"> Componentes Fundamentales</h2>
+        <ul class="lista-costos">
+            <li><strong>Tareas:</strong> Lista de actividades del proyecto.</li>
+            <li><strong>Barras Horizontales:</strong> Representan la duración de cada tarea.</li>
+            <li><strong>Escala Temporal:</strong> Define semanas o meses del proyecto.</li>
+            <li><strong>Responsables:</strong> Persona o área encargada de cada actividad.</li>
+            <li><strong>Hitos:</strong> Eventos importantes que marcan el cierre de una fase.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="modal" id="modalImportancia">
+    <div class="contenido-modal">
+        <span class="cerrar">&times;</span>
+        <h2><img src="imagenes/icono-importancia.png" alt="Importancia"> Relevancia e Impacto Industrial</h2>a
+        <p>
+
+            El Diagrama de Gantt es considerado una de las herramientas
+            más utilizadas en la gestión moderna de proyectos.
+        </p>
+
+        <ul class="lista-costos">
+            <li>Centraliza la comunicación del equipo.</li>
+            <li>Evita traslapes de actividades.</li>
+            <li>Facilita el seguimiento del proyecto.</li>
+            <li>Permite identificar la Ruta Crítica.</li>
+            <li>Reduce riesgos de retrasos.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="modal" id="modalEjemplo">
+    <div class="contenido-modal">
+        <span class="cerrar">&times;</span>
+        <h2><img src="imagenes/Logo.png" alt="DALy Web"> Aplicación en DALy Web</h2>
+
+        <p>
+            Durante el desarrollo de la Startup DALy Web, el Diagrama de
+            Gantt permite coordinar el trabajo de todas las áreas del equipo.
+        </p>
+
+        <ul class="lista-costos">
+            <li><strong>Semana 1:</strong> CEO y COO definen requerimientos mientras el CTO diseña la base de datos y la CFO analiza los costos iniciales.</li>
+            <li><strong>Semana 2 y 3:</strong> Desarrollo del backend y monitoreo del consumo de la API de OpenAI.</li>
+            <li><strong>Semana 4:</strong> Integración de la plataforma SaaS y preparación para la simulación del Shark Tank.</li>
+        </ul>
+    </div>
+</div>
+
+<footer class="footer" id="referencias">
+    <div class="footer-contenido">
+        <h2>
+            Referencias Bibliográficas
+        </h2>
+
+        <p class="footer-descripcion">
+            La información presentada en esta landing page fue investigada y
+            elaborada con base en las siguientes fuentes académicas y técnicas:
+        </p>
+
+        <div class="referencias">
+            <div class="referencia">
+                <img src="imagenes/icono-libro2.png" alt="Referencia">
+                <p>
+                    Chiavenato, I. (2020). <em>Introducción a la teoría general de la administración</em> (10.ª ed.). McGraw-Hill.
+                </p>
+
+            </div>
+            <div class="referencia">
+                <img src="imagenes/icono-libro2.png" alt="Referencia">
+                <p>
+                    Project Management Institute. (2021). <em>A Guide to the Project Management Body of Knowledge (PMBOK® Guide)</em> (7th ed.). Project Management Institute.
+                </p>
+            </div>
+
+            <div class="referencia">
+                <img src="imagenes/icono-libro2.png" alt="Referencia">
+                <p>
+                    OpenAI. (2026). <em>OpenAI API Platform: Token Usage Optimization and Budget Controls for Startup Deployments.</em>
+                </p>
+            </div>
+        </div>
+
+        <hr>
+        <div class="footer-final">
+            <img src="imagenes/favicon-light.png" alt="DALy Web">
+            <h3>DALy Web</h3>
+            <p>
+                Proyecto académico • Planeación y Organización del Trabajo • 2026
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+</html>
